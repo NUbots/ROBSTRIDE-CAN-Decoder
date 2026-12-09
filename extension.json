@@ -1,0 +1,13 @@
+{
+  "name": "ROBSTRIDE CAN decoder",
+  "apiVersion": "1.0.0",
+  "author": "Lily-Rose Dunbar",
+  "version": "0.0.1",
+  "description": "",
+  "extensions": {
+    "ROBSTRIDE CAN decoder": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
